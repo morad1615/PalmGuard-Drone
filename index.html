@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PalmGuard Drone</title>
+
+<style>
+
+/* HEADER */
+.main-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.main-title img {
+    width: 120px;
+    height: 120px;
+    border-radius: 10px;
+    border: 3px solid #22c55e;
+    object-fit: cover;
+    box-shadow: 0 0 25px #22c55e;
+    transition: 0.3s;
+}
+
+.main-title img:hover {
+    transform: scale(1.1);
+}
+
+/* BACKGROUND */
+body {
+    margin: 0;
+    font-family: Arial;
+    background: url("back.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+/* SECTIONS */
+section {
+    margin: 40px;
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+}
+
+/* TITLES */
+h1 {
+    text-align: center;
+    color: #22c55e;
+    font-size: 45px;
+    text-shadow: 0 0 20px #22c55e;
+}
+
+h2 {
+    color: #38bdf8;
+    text-shadow: 0 0 10px #38bdf8;
+}
+
+/* TEAM */
+.team-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    transition: 0.4s;
+    box-shadow: 0 0 20px rgba(0,255,200,0.2);
+}
+
+.card:hover {
+    transform: translateY(-15px) scale(1.05);
+    box-shadow: 0 0 40px #00f5d4;
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 10px;
+    border: 3px solid #00f5d4;
+    object-fit: cover;
+}
+
+/* DESIGN */
+.design-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.design-container img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #38bdf8;
+    transition: 0.3s;
+}
+
+.design-container img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #38bdf8;
+}
+
+/* VIDEOS */
+.video-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.video-container video {
+    width: 85%;          /* عرض أكبر ومناسب */
+    max-width: 900px;    /* مايزيدش عن حجم لابتوب */
+    height: auto;
+    max-height: 600px;   /* يقلل الطول */
+    border-radius: 15px;
+    border: 2px solid #00f5d4;
+    box-shadow: 0 0 15px rgba(0,255,200,0.3);
+    object-fit: cover;
+}
+
+/* CONTACT */
+.contact-icons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.contact-icons a img {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    transition: 0.3s;
+    border: 2px solid #00f5d4;
+}
+
+.contact-icons a img:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 15px #00f5d4;
+}
+
+a {
+    color: #00f5d4;
+    text-decoration: none;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<section>
+    <div class="main-title">
+        <img src="p.jpg">
+        <h1>PalmGuard Drone </h1>
+    </div>
+    <h3 style="text-align:center;">Smart Agricultural Drone</h3>
+</section>
+
+<!-- TEAM -->
+<section>
+    <h2>Project Team</h2>
+
+    <div class="team-container">
+
+        <div class="card">
+            <img src="my.jpg">
+            <h3>Ahmed Mohamed Ahmed</h3>
+            <p>Renewable Energy Engineering</p>
+            <p>Delta Technological University</p>
+            <span>Team Leader</span>
+        </div>
+
+        <div class="card">
+            <img src="boda.jpg">
+            <h3>Abdel-Rahman Mahmoud Ahmed</h3>
+            <p>Medical Lab Institute</p>
+            <p>Al-Azhar University</p>
+            <span>Data & Analysis</span>
+        </div>
+
+        <div class="card">
+            <img src="amr.jpg">
+            <h3>Amr Mohamed Fathy</h3>
+            <p>Renewable Energy Engineering</p>
+            <p>Delta Technological University</p>
+            <span>Mechanical Design</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section>
+    <h2>About the Project</h2>
+    <p>PalmGuard Drone is a smart solar-powered drone designed for early detection and treatment of palm tree diseases using thermal imaging and AI.</p>
+</section>
+
+<!-- TECHNOLOGIES -->
+<section>
+    <h2>Technologies Used</h2>
+    <ul>
+        <li>Solar-Powered Drones</li>
+        <li>Thermal Cameras</li>
+        <li>AI & Machine Learning</li>
+        <li>GPS Systems</li>
+        <li>Autonomous Control</li>
+    </ul>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+    <h2>How It Works</h2>
+    <p>The drone scans palm trees using thermal imaging and AI, detects disease, and performs spraying automatically.</p>
+</section>
+
+<!-- SOLIDWORKS -->
+<section>
+    <h2>SolidWorks Design</h2>
+
+    <div class="design-container">
+        <img src="1.jpg">
+        <img src="2.jpg">
+        <img src="3.jpg">
+        <img src="4.jpg">
+        <img src="5.jpg">
+        <img src="6.jpg">
+        <img src="d.jpg">
+    </div>
+</section>
+
+<!-- VIDEOS -->
+<section>
+    <h2>Project Videos</h2>
+
+    <div class="video-container">
+
+        <video controls>
+            <source src="v1.mp4" type="video/mp4">
+        </video>
+
+        <video controls>
+            <source src="v2.mp4" type="video/mp4">
+        </video>
+
+        <video controls>
+            <source src="v3.mp4" type="video/mp4">
+        </video>
+
+    </div>
+</section>
+
+<!-- SOCIAL IMPACT -->
+<section>
+    <h2>Social Impact</h2>
+    <ul>
+        <li>Protect palm crops</li>
+        <li>Reduce agricultural losses</li>
+        <li>Support farmers</li>
+        <li>Improve productivity</li>
+    </ul>
+</section>
+<!-- MARKET PROBLEM (EMPATHIZE) -->
+<section>
+    <h2>Market Problem – Empathize </h2>
+
+    <h3>1. Importance of Palm Trees in New Valley</h3>
+    <p>
+        New Valley Governorate is the leading region in Egypt for date production.
+        It contains more than 4.6 million palm trees, representing about 11% of Egypt’s total palm population.
+        Any issue affecting palm trees has a direct impact on the agricultural economy.
+    </p>
+
+    <h3>2. Production Scale</h3>
+    <p>
+        The governorate produces around 175,000 – 200,000 tons of dates annually,
+        with approximately 50,000 tons exported to international markets.
+        This makes palm farming a critical economic sector.
+    </p>
+
+    <h3>3. Agricultural Area</h3>
+    <p>
+        Palm trees are cultivated over more than 25,000 feddans,
+        and thousands of farmers depend on them as a primary source of income.
+    </p>
+
+    <h3>4. Agricultural Problems</h3>
+    <ul>
+        <li>Red Palm Weevil infestation</li>
+        <li>Fungal diseases</li>
+        <li>Fast disease spread between trees</li>
+    </ul>
+    <p>
+        The main issue is late detection, which often leads to the complete death of the palm tree.
+    </p>
+
+    <h3>5. Pest Spread</h3>
+    <p>
+        Around 94% of palm farms in Egypt are affected or at risk of Red Palm Weevil infestation.
+    </p>
+
+    <h3>6. Economic Losses</h3>
+    <p>
+        Annual losses due to palm tree diseases are estimated at around 213 million USD,
+        caused by tree death and reduced production.
+    </p>
+
+    <h3>7. Control Costs</h3>
+    <p>
+        Egypt spends approximately 5.7 million USD annually on pest control and prevention programs.
+    </p>
+
+    <h3>8. Infection Rate</h3>
+    <p>
+        In some farms, infection rates can reach up to 25% of all palm trees.
+    </p>
+
+    <h3>9. Late Detection Problem</h3>
+    <p>
+        The pest lives inside the trunk of the palm tree, making early detection very difficult
+        and often causing severe damage before symptoms appear.
+    </p>
+
+    <h3>💰 Direct Economic Impact</h3>
+    <p>
+        The price of a productive palm tree ranges from 1,500 to 5,000 EGP.
+        Losing just 100 trees can result in losses of up to 300,000 EGP.
+    </p>
+
+    <h3 style="color:#00f5d4;">🔥 Key Insight</h3>
+    <p>
+        More than 94% of palm farms in Egypt are exposed to Red Palm Weevil infestation,
+        causing annual losses of up to 213 million USD,
+        with infection rates reaching up to 25% in some farms.
+    </p>
+</section>
+
+<!-- FUTURE -->
+<section>
+    <h2>Future Development</h2>
+    <ul>
+        <li>Disease prediction</li>
+        <li>Expand to other crops</li>
+    </ul>
+</section>
+<p style="text-align:center; font-weight:bold; color:#ffcc00;">
+    In accordance with Egyptian aviation regulations, the design and manufacturing of drone systems require prior official authorization. Therefore, this project is currently planned to proceed only after obtaining all necessary legal and regulatory approvals.
+</p>
+
+<!-- CONTACT -->
+<section>
+    <h2>Contact</h2>
+
+    <div class="contact-icons">
+
+        <a href="https://www.facebook.com/share/1CSmpMQo54/">
+            <img src="f.jpg">
+        </a>
+
+        <a href="https://wa.me/+201212223761">
+            <img src="w.jpg">
+        </a>
+
+        <a href="https://www.linkedin.com/in/ahmed-morad-64b7b52a5">
+            <img src="l.jpg">
+        </a>
+
+        <a href="https://www.instagram.com/ahm7d_morad">
+            <img src="i.jpg">
+        </a>
+
+        <a href="mailto:ahmedmorad12223761@gmail.com">
+            <img src="g.jpg">
+        </a>
+
+        <a href="https://github.com/morad1615">
+            <img src="ge.jpg">
+        </a>
+
+    </div>
+</section>
+<script>
+const videos = document.querySelectorAll("video");
+
+videos.forEach(video => {
+    video.addEventListener("play", () => {
+        videos.forEach(v => {
+            if (v !== video) {
+                v.pause();   // يوقف أي فيديو تاني
+            }
+        });
+    });
+});
+</script>
+
+</body>
+</html>
